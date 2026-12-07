@@ -2,7 +2,7 @@
 
 > 超链导航最新备用域名：https://chaolian.app （超链导航官网无法访问时，可通过超链最新备用域名访问！）
 
-[超链导航](https://href.host)是一个安全稳定的币圈导航，提供币圈相关网站及交易所备用域名网址导航服务。通过智能采集和循环监测等技术实现交易所备用域名的网址管理维护，帮助全球用户平等访问币圈网址。
+[超链导航](https://href.host)（[HREF.HOST](https://href.host)）是一个安全稳定的币圈导航，提供币圈相关网站及交易所备用域名网址导航服务。通过智能采集和循环监测等技术实现交易所备用域名的网址管理维护，帮助全球用户平等访问币圈网址。
 
 - **欧易OKX备用域名网址导航**：https://href.host/okx （[欧易APP](https://href.host/okxapp)）
 - **币安Binance备用域名网址导航**：https://href.host/bn （[币安APP](https://href.host/bnapp)）
